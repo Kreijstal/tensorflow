@@ -31,6 +31,7 @@ limitations under the License.
 
 #include <algorithm>
 #include <cerrno>
+#include <string>
 #include <cstddef>
 #include <cstdint>
 #include <cstring>
